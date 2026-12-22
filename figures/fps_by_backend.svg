@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="900" height="480" fill="#ffffff"/>
+<text x="78" y="36" font-size="22" font-weight="700" fill="#1f2933">Detection speed: CPU vs MPS on an M1</text>
+<text x="78" y="60" font-size="14" fill="#8a94a6">Frames per second at batch size 1 · coco_val2017</text>
+<text x="18" y="244.0" font-size="12" fill="#8a94a6" transform="rotate(-90 18 244.0)" text-anchor="middle">frames per second</text>
+<line x1="78" y1="388.0" x2="870" y2="388.0" stroke="#e4e7eb"/>
+<text x="68" y="392.0" font-size="12" fill="#8a94a6" text-anchor="end">0</text>
+<line x1="78" y1="330.4" x2="870" y2="330.4" stroke="#e4e7eb"/>
+<text x="68" y="334.4" font-size="12" fill="#8a94a6" text-anchor="end">3</text>
+<line x1="78" y1="272.8" x2="870" y2="272.8" stroke="#e4e7eb"/>
+<text x="68" y="276.8" font-size="12" fill="#8a94a6" text-anchor="end">7</text>
+<line x1="78" y1="215.2" x2="870" y2="215.2" stroke="#e4e7eb"/>
+<text x="68" y="219.2" font-size="12" fill="#8a94a6" text-anchor="end">10</text>
+<line x1="78" y1="157.6" x2="870" y2="157.6" stroke="#e4e7eb"/>
+<text x="68" y="161.6" font-size="12" fill="#8a94a6" text-anchor="end">14</text>
+<line x1="78" y1="100.0" x2="870" y2="100.0" stroke="#e4e7eb"/>
+<text x="68" y="104.0" font-size="12" fill="#8a94a6" text-anchor="end">17</text>
+<text x="276.0" y="412" font-size="13" fill="#1f2933" text-anchor="middle">SSDlite320</text>
+<text x="276.0" y="427" font-size="13" fill="#1f2933" text-anchor="middle">MobileNetV3</text>
+<rect x="145.3" y="157.6" width="130.7" height="230.4" fill="#2563eb" rx="2"/>
+<text x="210.7" y="151.6" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">13.6</text>
+<rect x="276.0" y="210.3" width="130.7" height="177.7" fill="#d97706" rx="2"/>
+<text x="341.3" y="204.3" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">10.5</text>
+<text x="672.0" y="412" font-size="13" fill="#1f2933" text-anchor="middle">Faster</text>
+<text x="672.0" y="427" font-size="13" fill="#1f2933" text-anchor="middle">R-CNN ResNet50-FPN</text>
+<rect x="541.3" y="368.5" width="130.7" height="19.5" fill="#2563eb" rx="2"/>
+<text x="606.7" y="362.5" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">1.2</text>
+<rect x="672.0" y="362.9" width="130.7" height="25.1" fill="#d97706" rx="2"/>
+<text x="737.3" y="356.9" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="600">1.5</text>
+<rect x="78" y="454" width="13" height="13" fill="#2563eb" rx="2"/>
+<text x="97" y="465" font-size="13" fill="#1f2933">CPU</text>
+<rect x="132" y="454" width="13" height="13" fill="#d97706" rx="2"/>
+<text x="151" y="465" font-size="13" fill="#1f2933">MPS (GPU)</text>
+<text x="870" y="465" font-size="11" fill="#8a94a6" text-anchor="end">higher is better</text>
+</svg>

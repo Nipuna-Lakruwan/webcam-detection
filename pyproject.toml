@@ -1,0 +1,27 @@
+[project]
+name = "webcam-detection"
+version = "0.1.0"
+description = "Real-time object detection on an M1 Mac: CPU vs MPS backend benchmark and COCO mAP for torchvision detectors"
+readme = "README.md"
+authors = [
+    { name = "Nipuna Lakruwan", email = "laknipsa@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pillow>=10.0",
+    "pycocotools>=2.0.8",
+    "requests>=2.32",
+    "torch>=2.4",
+    "torchvision>=0.19",
+]
+
+[project.optional-dependencies]
+webcam = ["opencv-python>=4.10"]
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
